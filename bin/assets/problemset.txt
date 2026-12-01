@@ -1,0 +1,7 @@
+English|English|english|1
+cn|文言文|fuzzy|2|75
+bio|生物|exact|3
+Set|核心词汇|exact|4
+EnglishH|高阶词汇|exact|5
+2|生物2|exact|6
+EnglishWriting|EnglishWriting|fuzzy|7|95
