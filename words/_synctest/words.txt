@@ -1,0 +1,2 @@
+1|alpha|alpha meaning|cn
+2|beta|beta meaning|cn
