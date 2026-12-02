@@ -1,2 +1,0 @@
-1|override|override meaning|override sentence|cn
-9999|newone|new meaning|new sentence|cn
