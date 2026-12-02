@@ -121,7 +121,7 @@
 143|trapped|使落入险境；卡住|Several people were ___ in the burning building before the fire crew arrived.|cn
 146|ambulance|救护车|An ___ arrived within minutes of the emergency call.|cn
 149|construction|建筑，建造|The ___ of the new bridge will take at least three years.|cn
-151|dozens|许多；（一）打|___ of volunteers came to help clean up the beach.|cn
+151|Dozens|许多；（一）打|___ of volunteers came to help clean up the beach.|cn
 152|minor|轻微的，次要的|The driver suffered only ___ injuries in the accident.|cn
 154|screamed|尖叫|She ___ when she saw the snake in the grass.|cn
 156|choked|窒息|He ___ on a piece of bread and had to drink some water.|cn
@@ -510,7 +510,7 @@
 683|under construction|在建造中|The bridge is ___.|cn
 685|contradicts|与……矛盾|His behaviour ___ his promise.|cn
 696|discriminate|歧视|We must not ___ against anyone.|cn
-697|dozens of|许多|___ volunteers came to help.|cn
+697|Dozens of|许多|___ volunteers came to help.|cn
 698|two dozen|两打|She bought ___ eggs.|cn
 700|extension|延长的期限|The ___ of the deadline gave us more time.|cn
 701|extensive|广泛的|The research was ___.|cn
@@ -530,7 +530,7 @@
 729|advocate|拥护者|He is an ___ of reform.|cn
 730|allowance|津贴，零花钱|His parents give him a monthly ___.|cn
 731|allow|允许|They ___ us to leave early.|cn
-732|aside from|除……以外|___ the ending, I liked the poem.|cn
+732|Aside from|除……以外|___ the ending, I liked the poem.|cn
 733|(sets aside)(spares)|留出，腾出（时间）|She ___ time for reading every day.|let
 736|bent|决意|She was ___ on winning.|cn
 737|bend|屈服，顺从|He refused to ___ to their demands.|cn
@@ -572,7 +572,7 @@
 783|freezing|极冷的|It is ___ cold outside.|cn
 786|hence|因此|It was raining, ___ the delay.|cn
 787|ideal|理想的|This is an ___ place for a picnic.|cn
-788|ideally|理想情况下|___, we should leave early.|cn
+788|Ideally|理想情况下|___, we should leave early.|cn
 792|industrialized|工业化的|It is a highly ___ country.|cn
 793|inner|内心的|She found ___ peace.|cn
 797|liberties|自由权|Civil ___ are protected by law.|cn

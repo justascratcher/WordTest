@@ -64,7 +64,7 @@
 1927|(copy;create)|复制；创造|We imitate our parents and peers with uncanny fidelity, and then we tinker. We ___, and we ___.|cn
 1928|copying-and-tinkering process|复制与修补的过程|Our sociality spreads this ___ across groups and generations.|cn
 1929|one discovery becomes the floor for the next|一个发现成为下一个发现的基础|Our sociality spreads this process so that ___.|cn
-1930|in roughly the same period|大致在同一时期|___, humans went from Babylonian clay tablets to space rockets.|cn
+1930|In roughly the same period|大致在同一时期|___, humans went from Babylonian clay tablets to space rockets.|cn
 1931|a mode of thinking|一种思维方式|As a craft, science is ___.|cn
 1932|a special way of paying attention to the world|一种关注世界的特殊方式|As a craft, science is a mode of thinking; ___.|cn
 1933|regards phenomena as something more than mere appearance|把现象视为不仅仅是表象的东西|To the scientist's eye, the universe is a lens that ___.|cn

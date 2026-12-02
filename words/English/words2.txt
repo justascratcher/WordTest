@@ -86,7 +86,7 @@
 1228|greed|贪欲，贪婪|The story is about the destructive power of ___.|cn
 1229|greedily|贪婪地|He ___ ate the whole cake.|cn
 1230|alternative|可供选择的事物|We have no ___ but to wait.|cn
-1231|alternative|可供替代的；非传统的|___ energy sources are becoming more common.|cn
+1231|Alternative|可供替代的；非传统的|___ energy sources are becoming more common.|cn
 1232|alternatives|可供选择的事物|There are several ___ to consider.|cn
 1233|alternatively|或者，作为替代|We could take the train, or ___ , drive there.|cn
 1234|decrease|减少，降低|The number of new cases began to ___ last month.|cn
@@ -167,7 +167,7 @@
 1330|seeds|种子|Plant the ___ in spring.|cn
 1331|seed|起源，起因|The idea was the ___ of a revolution.|cn
 1332|virtual|虚拟的，模拟的|The training uses ___ reality to simulate real situations.|cn
-1333|(virtual;reality)|虚拟现实|___ ___ is changing the way we learn and work.|cn
+1333|(Virtual;reality)|虚拟现实|___ ___ is changing the way we learn and work.|cn
 1334|virtually|几乎，事实上|The two designs are ___ identical.|cn
 1335|sensor|传感器|The ___ detects movement and turns on the light.|cn
 1336|sensors|传感器|The building is equipped with smoke ___.|cn
@@ -179,7 +179,7 @@
 1344|barrier|障碍，阻力|Language can be a ___ to communication.|cn
 1345|barriers|障碍|The government is trying to remove trade ___.|cn
 1346|initial|最初的，开始的|My ___ reaction was one of shock.|cn
-1347|initially|最初，起初|___ , I didn’t like the idea.|cn
+1347|Initially|最初，起初|___ , I didn’t like the idea.|cn
 1348|initiate|开始，发起|The company will ___ a new training programme.|cn
 1349|weeds|杂草，野草|The garden was full of ___.|cn
 1350|weeds|杂草|He spent the afternoon pulling up ___.|cn
@@ -317,7 +317,7 @@
 1492|tackle|应付，处理|The government must ___ the problem of unemployment.|cn
 1493|tackled|处理|She ___ the difficult task with determination.|cn
 1494|(centimetres/centimeters)|厘米|The wound was about three ___ long.|cn
-1495|acupuncture|针刺疗法|___ has been used in China for thousands of years.|cn
+1495|Acupuncture|针刺疗法|___ has been used in China for thousands of years.|cn
 1496|needle|针|The nurse inserted the ___ into his arm.|cn
 1497|needles|针|The ___ used in acupuncture are very thin.|cn
 1498|solid|实心的；固体的|The ball is made of ___ rubber.|cn
@@ -337,7 +337,7 @@
 1512|organ|器官|The heart is a vital ___.|cn
 1513|organ|风琴|He plays the ___ in the church.|cn
 1514|organs|器官|The donor's ___ were transplanted into several patients.|cn
-1515|organic|器官的；有机的|___ food is becoming increasingly popular.|cn
+1515|Organic|器官的；有机的|___ food is becoming increasingly popular.|cn
 1516|severe|十分严重的|The patient suffered from ___ chest pain.|cn
 1517|severe|严厉的|The judge gave him a ___ sentence.|cn
 1518|severely|严重地|He was ___ injured in the accident.|cn
@@ -538,7 +538,7 @@
 1715|dexterity|手指的灵活性|Finger ___ helped her play the fast piano passages without hitting a single wrong note.|cn
 1716|dexterity|操作精细工具的手巧|The jeweller relied on ___ with fine tools to reset the loose stone without scratching the gold.|cn
 1717|dexterity|（动作的）敏捷；矫捷|They moved through the dark forest with the confidence and ___ of practised scouts, silent and sure-footed.|cn
-1718|with dexterity|灵巧地；熟练地|___ beyond measure, the chef flipped the pancakes in midair, their golden edges glistening in the sunlight.|cn
+1718|With dexterity|灵巧地；熟练地|___ beyond measure, the chef flipped the pancakes in midair, their golden edges glistening in the sunlight.|cn
 1719|with dexterity|（化解僵局的）机敏；圆通|The director hedged the difficult question ___, never quite answering but leaving everyone satisfied.|cn
 1720|manual dexterity|手部灵巧；动手能力|A surgeon’s profession demands exceptional ___; every movement of the fingers must be exact.|cn
 1721|manual dexterity|手眼协调的精细操作能力|The ancient craft of watchmaking is a true test of ___, requiring patience as much as skill.|cn
