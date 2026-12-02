@@ -1,29 +1,10 @@
-1845|indignation|愤慨|The reaction from the math community has been a mix of ___, astonishment, and sorrow.|cn
-1846|astonishment|震惊|The reaction has been a mix of indignation, ___, and sorrow.|cn
-1847|sorrow|悲伤|The reaction has been a mix of indignation, astonishment, and ___.|cn
-1848|annihilated|毁灭|They have ___ my field of research.|cn
-1849|literally|确实地|I ___ cried when I spoke to Wired a few weeks ago.|cn
-1850|disorientation|迷失方向；茫然|The feeling is ___.|cn
-1851|discombobulated|困惑不安的|I'm ___ some days.|cn
-1852|exhilarated|兴奋不已的|I'm ___ some days.|cn
-1853|grief|悲伤|And there is enormous ___.|cn
-1854|technological grief|技术性悲伤|I wanted to talk to one of the mourners to understand their ___.|cn
-1855|mourners|哀悼者|I wanted to talk to one of the ___.|cn
-1856|bruised ego|受伤的自尊|I wanted to know if theirs was a familiar case of ___ or disappointment.|cn
-1857|akin to|类似于|This is ___, say, a boy who spends an hour building a tower out of blocks.|cn
-1858|smash;to smithereens|把……打得粉碎|He watches his big brother ___ the thing ___.|cn
-1859|profound|深刻的|Or something stranger and more ___.|cn
-1860|realist|现实主义者|But I am a ___ who recognizes that technology is changing everything.|cn
-1861|recognizes|认识到|But I am a realist who ___ that a rapidly improving technology is destined to change society.|cn
-1862|rapidly improving technology|快速进步的技术|A ___ whose output is intelligence is destined to make violent contact with society.|cn
-1863|output is intelligence|产出是智力|A technology whose ___ is destined to reshape society.|cn
 1864|destined to|注定|A rapidly improving technology is ___ make violent contact with modern sensibility.|cn
 1865|make violent contact with|与……发生猛烈碰撞|New technology is destined to ___ traditional values.|cn
 1866|violent contact|猛烈碰撞|New technology is destined to make ___ with traditional values.|cn
 1867|modern sensibility|现代情感|It makes violent contact with a ___ that prizes human intellect.|cn
 1868|prizes|珍视；重视|A modern sensibility ___ human intellect and self-worth.|cn
 1869|human intellect|人类智力（这个词比常见的那个智力更狭隘）|A modern sensibility prizes ___ and often equates it with purpose.|cn
-1870|equate;with|把……等同于……|People often ___ intellect ___ purpose, dignity, and self-worth.|cn
+1870|(equate;with)|把……等同于……|People often ___ intellect ___ purpose, dignity, and self-worth.|cn
 1871|purpose, dignity, and self-worth|目标、尊严和自我价值|Human intellect is often equated with ___.|cn
 1872|self-worth|自我价值|People often equate intellect with purpose, dignity, and ___.|cn
 1873|sociality|社会性|Some might say intelligence and ___.|cn
@@ -80,7 +61,7 @@
 1924|To be honest|说实话|___, I also wanted to know what it might feel like for me.|cn
 1925|wiped clean from existence|从存在中被彻底抹去|Hundreds of millions of jobs will be ___ in the next five years.|cn
 1926|unusually suited to|特别适合|Human intelligence is ___ imitation and iteration.|cn
-1927|copy;create|复制；创造|We imitate our parents and peers with uncanny fidelity, and then we tinker. We ___, and we ___.|cn
+1927|(copy;create)|复制；创造|We imitate our parents and peers with uncanny fidelity, and then we tinker. We ___, and we ___.|cn
 1928|copying-and-tinkering process|复制与修补的过程|Our sociality spreads this ___ across groups and generations.|cn
 1929|one discovery becomes the floor for the next|一个发现成为下一个发现的基础|Our sociality spreads this process so that ___.|cn
 1930|in roughly the same period|大致在同一时期|___, humans went from Babylonian clay tablets to space rockets.|cn

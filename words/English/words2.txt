@@ -1,15 +1,3 @@
-1123|counter|柜台|She left the key at the reception ___ .|cn
-1124|courage|勇气|It takes great ___ to admit your mistakes.|cn
-1125|crashed|碰撞|The two cars ___ into each other at the crossroads.|cn
-1126|create|创造|The project aims to ___ more job opportunities for young people.|cn
-1127|credit|信用；赞扬|He deserves ___ for the team's success.|cn
-1128|crime|犯罪|The city has seen a sharp drop in ___ this year.|cn
-1129|criterion|标准|The main ___ for selection is relevant work experience.|cn
-1130|crowd|人群|A large ___ gathered outside the stadium.|cn
-1131|crucial|至关重要的|Timing is ___ to the success of this plan.|cn
-1132|crude|粗糙的；未加工的|The country exports large quantities of ___ oil.|cn
-1133|cruise|巡航|They went on a two-week ___ around the Mediterranean.|cn
-1134|cultivate|培养|Reading widely helps to ___ a love of learning.|cn
 1135|cure|治愈|There is still no known ___ for this disease.|cn
 1136|current|当前的|The ___ situation is much better than we expected.|cn
 1137|curve|曲线|The road takes a sharp ___ to the left.|cn
@@ -176,10 +164,10 @@
 1327|fountains|喷水池|The garden has several beautiful ___.|cn
 1328|contemporary|当代的，现代的|The museum has a collection of ___ art.|cn
 1329|contemporary|同代人，同辈人|She was a ___ of Shakespeare.|cn
-1330|seed|种子|Plant the ___s in spring.|cn
+1330|seeds|种子|Plant the ___ in spring.|cn
 1331|seed|起源，起因|The idea was the ___ of a revolution.|cn
 1332|virtual|虚拟的，模拟的|The training uses ___ reality to simulate real situations.|cn
-1333|virtual reality|虚拟现实|___ ___ is changing the way we learn and work.|cn
+1333|(virtual;reality)|虚拟现实|___ ___ is changing the way we learn and work.|cn
 1334|virtually|几乎，事实上|The two designs are ___ identical.|cn
 1335|sensor|传感器|The ___ detects movement and turns on the light.|cn
 1336|sensors|传感器|The building is equipped with smoke ___.|cn
@@ -213,9 +201,9 @@
 1368|superior|更好的，优越的|This model is clearly ___ to the older one.|cn
 1369|dispute|争论，辩论|The two countries are involved in a border ___.|cn
 1370|nomadic|游牧的，流浪的|The tribe has a ___ way of life.|cn
-1371|nomad|游牧者|The ___s move with the seasons.|cn
+1371|nomads|游牧者|The ___ move with the seasons.|cn
 1372|law-abiding|遵纪守法的|Most citizens are ___ and pay their taxes.|cn
-1373|awe|使惊叹，使敬畏|The audience was ___d by the performance.|cn
+1373|awed|使惊叹，使敬畏|The audience was ___ by the performance.|cn
 1374|in awe|敬畏地|The children stared ___ at the huge dinosaur skeleton.|cn
 1375|awful|可怕的；糟糕的|The weather was absolutely ___.|cn
 1376|awesome|令人惊叹的|The view from the mountain top is ___.|cn
@@ -306,10 +294,8 @@
 1465|(prohibition)(ban)|禁止；禁令|The government imposed a ___ on tobacco advertising.|cn
 1466|flu|流感|She caught the ___ and had to stay in bed for a week.|cn
 1467|characteristic|特征|The main ___ of this disease is a high fever.|cn
-1468|characteristic|典型的|It is ___ of him to arrive late.|cn
 1469|characteristics|特征|The two species share several physical ___.|cn
 1470|debate|辩论|The two candidates will ___ the issue on television tonight.|cn
-1471|debate|辩论|The proposal is still under ___.|cn
 1473|artificial|人工的，人造的|The lake is actually ___ , not natural.|cn
 1474|artificial|虚假的|She gave an ___ smile to hide her disappointment.|cn
 1475|artificially|人工地|The fruit was ___ ripened.|cn
@@ -396,7 +382,6 @@
 1557|examine|审查|The committee will ___ the evidence.|cn
 1558|examined|考，测试|Students will be ___ on everything they have learned.|cn
 1559|(examination/exam)|考试；检查；体检|She passed the medical ___.|let
-1560|anxiety|焦虑|His ___ before the interview was obvious.|cn
 1561|anxiety|渴望|Her ___ to succeed drove her to work hard.|cn
 1562|anxious|焦虑的|She was ___ about her son's safety.|cn
 1563|anxious|渴望的|He was ___ to leave.|cn
@@ -549,7 +534,7 @@
 1711|about to|即将（最中性、最日常，适合快速推进情节）|He was ___ leave when he noticed the letter on the table, unopened.|cn
 1712|on the edge of|几乎要；处在……的边缘（口语化，常与抽象情绪搭配）|She was ___ screaming, but she pressed her lips together and said nothing.|cn
 1713|dexterity|（手部的）灵巧；熟练|She showed remarkable ___ as she threaded the tiny bead onto the broken bracelet, her fingers steady and precise.|cn
-1714|(dexterity)/(deftness)|（思维或处事的）机敏；灵活|He answered the reporter‘s angry question with calm ___ and a short joke, easing the tension in the room at once.|cn
+1714|(dexterity)(deftness)|（思维或处事的）机敏；灵活|He answered the reporter‘s angry question with calm ___ and a short joke, easing the tension in the room at once.|cn
 1715|dexterity|手指的灵活性|Finger ___ helped her play the fast piano passages without hitting a single wrong note.|cn
 1716|dexterity|操作精细工具的手巧|The jeweller relied on ___ with fine tools to reset the loose stone without scratching the gold.|cn
 1717|dexterity|（动作的）敏捷；矫捷|They moved through the dark forest with the confidence and ___ of practised scouts, silent and sure-footed.|cn
@@ -588,7 +573,7 @@
 1750|paternal|父亲的；父系的|His ___ grandmother had been a schoolteacher in a one-room schoolhouse, and she still corrected his grammar at eighty-six.|cn
 1751|maternal|母亲的；母系的|There was something deeply ___ in the way she tucked the blanket around the child's shoulders, even though she was not much older than he was.|cn
 1752|transcontinental|横贯大陆的|He had taken a ___ train once, as a young man, and still talked about the three days he spent watching the country slide past the window.|cn
-1753|intertwine|（使）交织；紧密相连|Their fingers ___d on the table between the cups, neither of them saying anything, the silence warm and full.|cn
+1753|intertwined|（使）交织；紧密相连|Their fingers ___ on the table between the cups, neither of them saying anything, the silence warm and full.|cn
 1754|mantel|壁炉架；壁炉台|A photograph of the two of them, sunburnt and laughing, still stood on the ___ above the cold fireplace.|cn
 1755|widower|鳏夫；丧妻未再娶的男人|He had been a ___ for eleven years, and he still set two cups on the table every morning before catching himself.|cn
 1756|expatriate|侨民；移居国外者|She had lived as an ___ in three different countries, but nowhere had ever felt as strange as the town she grew up in.|cn
@@ -625,7 +610,7 @@
 1787|contractor|承包商；承包人|The ___ promised to finish the renovation by the end of the month.|cn
 1788|sign a contract|签订合同|Before any work begins, both sides must ___.|cn
 1789|relevant|相关的；切题的|Please include only the most ___ information in your report.|cn
-1790|relate;to|把……与……联系起来|The study tries to ___ air pollution ___ rising rates of asthma.|cn
+1790|(relate;to)|把……与……联系起来|The study tries to ___ air pollution ___ rising rates of asthma.|cn
 1791|related|相关的；有联系的|The two problems are closely ___.|cn
 1792|By all means|当然可以；务必|“May I come and have a look?” “___.”|cn
 1793|restorative|恢复体力的；恢复健康的|A hot bath can feel deeply ___ after a long day.|cn
@@ -636,16 +621,16 @@
 1798|at a steady pace|以平稳的速度|He walked ___ , neither too fast nor too slow.|cn
 1799|restricted|受限制的；有限的|Access to the laboratory is ___ to authorized staff only.|cn
 1800|restrictive|限制性的；约束性的|The new ___ rules make it harder for small businesses to operate.|cn
-1801|restrict;to|把……限制在……|We ___ applications ___ people who live in the region.|cn
+1801|(restrict;to)|把……限制在……|We ___ applications ___ people who live in the region.|cn
 1802|prohibitive|高得负担不起的；令人望而却步的|The cost of private treatment can be ___.|cn
 1803|(prohibit;from/prohibited;from)|禁止某人做某事|The school rules ___ students ___ using phones during class.|cn
 1804|forbade|禁止（forbid 的过去式）|They ___ smoking in the office.|cn
 1805|forbidden|被禁止的；严禁的|It is ___ to smoke at school.|cn
-1806|forbid;to|禁止某人做某事|I ___ you ___ call me late at night.|cn
+1806|(forbid;to)|禁止某人做某事|I ___ you ___ call me late at night.|cn
 1807|banned|禁止；禁令|The government has ___ the use of chemical weapons.|cn
 1808|banned|被禁止的|She was ___ from athletics for two years.|cn
 1809|ban on|对……的禁令|There is a ___ smoking in the theatre.|cn
-1810|restrain;from|克制不做……；抑制|I had to ___ myself ___ telling him what I thought of him.|cn
+1810|(restrain;from)|克制不做……；抑制|I had to ___ myself ___ telling him what I thought of him.|cn
 1811|restrained himself|克制住自己|With an effort, he ___.|cn
 1812|hindering|阻碍；妨碍|The witness refused to cooperate, ___ the investigation.|cn
 1813|hindered|阻碍了|Further investigation was ___ by the loss of all documentation.|cn
@@ -657,7 +642,7 @@
 1819|equipped to|有能力做；具备做……的条件|The team is fully ___ handle the emergency.|cn
 1820|equipped with|配备有某物|The car is ___ air conditioning and a navigation system.|cn
 1821|equipped|配备有……的；有能力的|The hospital is ___ with the latest equipment.|cn
-1822|grateful to;for|因某事感激某人|I am deeply ___ you ___ all your help.|cn
+1822|(grateful to;for)|因某事感激某人|I am deeply ___ you ___ all your help.|cn
 1823|(fuelled a debate/fueled a debate)|激起争论|The new study has ___ about the safety of the drug.|cn
 1824|fossil fuel|化石燃料|The country is trying to reduce its dependence on ___.|cn
 1825|ward off|驱避；防止；击退|I tried different remedies to ___ a cold.|cn
@@ -668,7 +653,7 @@
 1830|goes back to|追溯到；始于|This tradition ___ the Middle Ages.|cn
 1831|originate in|起源于|The disease is thought to ___ Central Africa.|cn
 1832|traced to|可追溯到|The custom can be ___ ancient times.|cn
-1833|trace;back to|追溯到|We can ___ the history ___ several centuries.|cn
+1833|(trace;back to)|追溯到|We can ___ the history ___ several centuries.|cn
 1834|switchable|可切换的|The device has two ___ power settings.|cn
 1835|examiner|考官；审查员|The ___ asked the candidate a series of difficult questions.|cn
 1836|examinee|应试者；受试者|Each ___ was given three hours to complete the paper.|cn
@@ -680,3 +665,22 @@
 1842|game-changer|改变格局的人或事物|The new drug was hailed as a ___ in cancer treatment.|cn
 1843|stunned|使震惊|The mathematical community was ___ by the publication of hundreds of proofs.|cn
 1844|stumped|难住|Many of these proofs had ___ the world's best mathematicians for decades.|cn
+1845|indignation|愤慨|The reaction from the math community has been a mix of ___, astonishment, and sorrow.|cn
+1846|astonishment|震惊|The reaction has been a mix of indignation, ___, and sorrow.|cn
+1847|sorrow|悲伤|The reaction has been a mix of indignation, astonishment, and ___.|cn
+1848|annihilated|毁灭|They have ___ my field of research.|cn
+1849|literally|确实地|I ___ cried when I spoke to Wired a few weeks ago.|cn
+1850|disorientation|迷失方向；茫然|The feeling is ___.|cn
+1851|discombobulated|困惑不安的|I'm ___ some days.|cn
+1852|exhilarated|兴奋不已的|I'm ___ some days.|cn
+1853|grief|悲伤|And there is enormous ___.|cn
+1854|technological grief|技术性悲伤|I wanted to talk to one of the mourners to understand their ___.|cn
+1855|mourners|哀悼者|I wanted to talk to one of the ___.|cn
+1856|bruised ego|受伤的自尊|I wanted to know if theirs was a familiar case of ___ or disappointment.|cn
+1857|akin to|类似于|This is ___, say, a boy who spends an hour building a tower out of blocks.|cn
+1858|(smash;to smithereens)|把……打得粉碎|He watches his big brother ___ the thing ___.|cn
+1859|profound|深刻的|Or something stranger and more ___.|cn
+1860|realist|现实主义者|But I am a ___ who recognizes that technology is changing everything.|cn
+1861|recognizes|认识到|But I am a realist who ___ that a rapidly improving technology is destined to change society.|cn
+1862|rapidly improving technology|快速进步的技术|A ___ whose output is intelligence is destined to make violent contact with society.|cn
+1863|output is intelligence|产出是智力|A technology whose ___ is destined to reshape society.|cn
