@@ -1,0 +1,857 @@
+1|portrait|肖像，半身画像|The artist painted a ___ of the old man, capturing every detail of his face.|cn
+2|landscape|乡村风景画|This ___ shows a peaceful village with green hills and a river.|cn
+3|wander|闲逛，漫步|We decided to ___ through the old town without any map.|cn
+5|gallery|展览馆，画廊|Her paintings were displayed in a small ___ near the city centre.|cn
+7|decades|十年|The photographs had been kept in the family for ___ before they were donated.|cn
+8|mostly|主要地，一般地|The visitors were ___ young people from the nearby university.|cn
+9|pond|池塘，水池|The children fed the ducks at the ___ behind the house.|cn
+10|canvas|画布，油画|She prepared a large ___ before starting her new painting.|cn
+11|(neighbourhood/neighborhood)|街区，城区|The whole ___ came together to clean up the park.|cn
+14|setting|环境，背景|The ___ of the novel is a quiet village in the mountains.|cn
+15|like-minded|想法相同的，志趣相投的|She joined a group of ___ people who shared her love of painting.|cn
+16|liberation|解放，摆脱|The ___ of the city was celebrated with music and dancing.|cn
+17|opposed|截然不同的；强烈反对的|Her parents were ___ to the idea of her studying art abroad.|cn
+18|(dominates/dominated)|支配，控制|A huge tree ___ the small garden and blocks most of the sunlight.|cn
+22|brushwork|笔触，画法|The ___ in this painting is very free and energetic.|cn
+23|realistic|逼真的，栩栩如生的|The portrait was so ___ that it looked like a photograph.|cn
+24|essence|本质，精髓|The ___ of his art is simplicity and honesty.|cn
+25|vivid|鲜明的，耀眼的|She has a ___ memory of her first visit to the museum.|cn
+26|vision|远见卓识；视力|The artist had a clear ___ of what he wanted to create.|cn
+27|display|陈列，展出|The museum will ___ rare fossils to the public this month.|cn
+29|worthy|值得的；值得尊敬的|The exhibition is well ___ of a visit if you are interested in modern art.|cn
+30|calling|职业，事业；使命感|She felt that teaching art was her true ___.|cn
+31|shade|阴影部分；色度|The artist used different ___s of blue to create depth in the sky.|cn
+33|bathed|以光线洒满，使沐浴|The valley was ___ in golden light at sunset.|cn
+35|waged|开始，发动|The campaign ___ by the local council aimed to bring art to schools.|cn
+36|campaign|活动，运动|A national ___ was launched to protect traditional crafts.|cn
+37|architecture|建筑设计，建筑风格|He studied ___ at university before becoming a painter.|cn
+38|structure|结构，构造|The ___ of the painting is carefully balanced.|cn
+39|enormous|巨大的，庞大的|An ___ crowd gathered outside the gallery for the opening.|cn
+40|insight|洞察力，深刻见解|The book gives us a fascinating ___ into the artist's mind.|cn
+41|apparent|显而易见的，明白易懂的|It was ___ from her expression that she disliked the painting.|cn
+42|crisis|危机，紧要关头|The museum faced a financial ___ after funding was cut.|cn
+45|overthrow|推翻，打倒|The revolution aimed to ___ the old regime.|cn
+46|overthrew|推翻，打倒|The revolution ___ the old regime in a matter of weeks.|cn
+47|outstanding|杰出的，突出的|She received an award for her ___ contribution to modern art.|cn
+48|rare|稀少的，罕见的|This is a ___ example of the artist's early work.|cn
+49|career|职业，事业|He gave up a successful ___ in law to become a painter.|cn
+50|critic|批评家，评论家|The ___ praised the exhibition for its originality.|cn
+51|liberty|自由|The poet valued ___ above all else and refused to be bound by social rules.|cn
+52|distinguish|成为……的特征；区分|What ___es this poem from others is its unusual use of rhythm.|cn
+53|distinguished|成为……的特征；区分|The poem is ___ for its vivid imagery and emotional depth.|cn
+54|claim|宣称，声称|Some critics ___ that this poem was written in a single night.|cn
+55|claimed|宣称，声称|The poet ___ that the words had come to him in a dream.|cn
+56|blame|把……归咎于，责怪|It is unfair to ___ the translator for losing the poem's original beauty.|cn
+57|blamed|把……归咎于，责怪|The failure of the collection was ___ on poor marketing rather than weak writing.|cn
+58|grasp|理解，领会；抓紧|It took me several readings to ___ the central meaning of the poem.|cn
+59|grasped|理解，领会；抓紧|She finally ___ what the poet meant by “the road not taken.”|cn
+60|owe|欠（情）；归功于|I ___ a debt of gratitude to my teacher for introducing me to poetry.|cn
+61|owed|欠（情）；归功于|The poet ___ much of his early inspiration to the landscapes of his childhood.|cn
+62|advocate|拥护，支持，提倡|The magazine ___s a return to simpler, more direct poetic language.|cn
+64|reward|奖励，回报|The real ___ of reading poetry is the pleasure of discovering new ways of seeing.|cn
+65|rewarding|有益的，值得的|Translating poetry is difficult but deeply ___ work.|cn
+66|debt|人情债，恩情|The writer acknowledged his ___ to the folk songs of his region.|cn
+67|implies|含有……的意思，暗示|The final line ___ that the speaker has finally found peace.|cn
+69|implication|含意，暗示|The ___ of the poem is that beauty and sadness are inseparable.|cn
+70|detect|发现，查明|A careful reader can ___ a note of irony beneath the surface.|cn
+72|detective|侦探|Reading a poem is like being a ___ , searching for clues in every line.|cn
+73|interpret|解释，阐释|Different readers may ___ the same poem in completely different ways.|cn
+75|interpretation|解释，演绎|Her ___ of the sonnet focused on its religious imagery.|cn
+76|interpreter|口译员|The poet worked as an ___ for a publishing house before becoming famous.|cn
+77|patience|耐心，忍耐力|Reading complex poetry requires ___ and a willingness to reread.|cn
+78|patient|有耐心的|A good teacher is ___ with students who struggle to understand metaphor.|cn
+79|impatient|没有耐心的|He grew ___ with poems that seemed to hide their meaning deliberately.|cn
+80|stability|稳定，稳固|The regularity of the rhyme scheme gives the poem a sense of ___.|cn
+81|stable|稳定的，稳固的|Despite its emotional subject, the poem maintains a ___ and controlled tone.|cn
+82|tolerate|容忍，忍受|Great poetry can ___ many different interpretations without losing its power.|cn
+83|tolerant|宽容的，容忍的|A ___ reader accepts that a poem may mean something different to each person.|cn
+84|tolerance|宽容|Reading world poetry encourages ___ and understanding across cultures.|cn
+85|frozen|结冰的，冰封的|The ___ lake in the opening stanza suggests a world paused in time.|cn
+86|freeze|冻结，结冰|The poet uses the image of a river about to ___ to suggest approaching change.|cn
+87|freezing|极冷的，冰冻的|The ___ wind described in the poem mirrors the speaker's loneliness.|cn
+88|complex|复杂的，难懂的|The poem's ___ structure reflects the tangled emotions of its speaker.|cn
+89|constantly|始终，一直|The imagery ___ shifts between light and darkness throughout the poem.|cn
+92|striking|引人注目的，显著的|The most ___ feature of the poem is its repeated use of the color white.|cn
+93|representative|代表；典型的|This poem is ___ of the romantic style that dominated the era.|cn
+94|represent|代表；描绘|The frozen landscape is used to ___ the speaker's emotional state.|cn
+95|representation|表现，描述|The poet's ___ of nature is not realistic but highly symbolic.|cn
+96|cast|投射；投掷|The news of the loss ___ a shadow over the whole collection.|cn
+97|cast down|沮丧，不愉快（词组）|The speaker feels ___ by the memory of a past failure.|cn
+98|cast aside|抛弃，丢弃|The poem suggests that we should ___ our fears and embrace uncertainty.|cn
+99|owe it to yourself|自己应该做某事|You ___ to read this poem at least twice before judging it.|cn
+100|in debt|负债|The young writer was deeply ___ after self-publishing his first collection.|cn
+101|blame|把某事归咎于某人/某事|Critics often ___ the decline of poetry on the rise of digital media.|cn
+102|dig up|发现，搜集，查明|The scholar managed to ___ an early draft of the poem in the archive.|cn
+103|set aside|把……放一边；留出|She ___ her own writing for months to finish translating the collection.|cn
+104|broke with|与某事终止关联，破除|The poet deliberately ___ traditional forms and invented his own rhythm.|cn
+105|allow for|体谅；考虑到|A good translation should ___ differences in cultural associations.|cn
+106|rigid|死板的，僵硬的|The poem's ___ rhyme scheme makes it difficult to translate naturally.|cn
+107|era|时代，年代|The post-war ___ produced some of the most experimental poetry of the century.|cn
+108|district|区，行政区|The poet grew up in a rural ___ where oral poetry was still a living tradition.|cn
+109|hence|因此，由此|The poem uses no punctuation, ___ the reader must decide where each thought ends.|cn
+110|Confucianism|儒学，孔子学说|Classical Chinese poetry is deeply influenced by ___ and its emphasis on harmony.|cn
+111|encounter|遭遇，遇到|The speaker's ___ with a stranger on the road becomes the poem's turning point.|cn
+112|legend|传说，传奇|According to ___, the poet wrote this piece the night before his execution.|cn
+113|Taoism|道教，道家学说|The image of the flowing river reflects a ___ belief in effortless action.|cn
+114|triumph|巨大成功，胜利|The collection was a ___ of patience and careful revision.|cn
+115|undergo|经历，经受|The poem's meaning seems to ___ a change each time you return to it.|cn
+116|underwent|经历，经受|The text ___ several revisions before it reached its final form.|cn
+118|nourished|滋养，培养|His early work was ___ by the folk songs his grandmother sang.|cn
+119|frost|霜|The ___ on the window in the first line signals the poem's cold emotional landscape.|cn
+120|impostor|冒名顶替者|The poem warns against mistaking an ___ for a true voice of feeling.|cn
+121|belief|看法，信念；信仰|The poet's ___ in the redemptive power of nature runs through every stanza.|cn
+122|believable|可信的|The speaker's grief feels entirely ___ because the details are so precise.|cn
+123|character|性格，品质；特征|The ___ of the speaker is revealed gradually through small, telling details.|cn
+124|characterize|是……的特征，以……为典型|What ___s this poet's work is its blend of simplicity and deep feeling.|cn
+125|logic|逻辑；思维方式|The poem does not follow ordinary ___ ; it moves by association and image.|cn
+126|logical|符合逻辑的；合乎情理的|There is a ___ progression from the description of winter to the hope of spring.|cn
+127|dwell|居住；栖身|The poem invites the reader to ___ on the image of the empty house.|cn
+128|dweller|居民，居住者|The speaker describes himself as a ___ of two worlds, past and present.|cn
+129|industrial|工业的|The poet contrasts the quiet of nature with the noise of the ___ city.|cn
+130|industrialize|使工业化|The region described in the poem had not yet begun to ___ .|cn
+131|industrialization|工业化|The poem reflects the poet's anxiety about rapid ___ .|cn
+132|glory|光荣，荣耀|The poem looks back on the ___ of a lost civilization.|cn
+133|glorious|荣耀的；壮丽的|The final stanza describes a ___ sunset that seems to promise renewal.|cn
+135|contradictory|相互矛盾的，对立的|The poem expresses ___ feelings of love and resentment toward the same person.|cn
+136|doubt|怀疑，疑惑|The speaker expresses ___ about whether the road will ever lead home.|cn
+138|rhyme|押韵；韵脚|The poem's irregular ___ gives it a conversational quality.|cn
+139|rhythm|节奏，韵律|The slow, steady ___ of the lines imitates the movement of a funeral procession.|cn
+140|dimension|方面，维度；尺寸|The poem gains a new ___ when read in the context of the poet's biography.|cn
+141|critical|批评的，批判性的；关键的|A good reader should take a ___ attitude towards what they read.|cn
+143|trapped|使落入险境；卡住|Several people were ___ in the burning building before the fire crew arrived.|cn
+146|ambulance|救护车|An ___ arrived within minutes of the emergency call.|cn
+149|construction|建筑，建造|The ___ of the new bridge will take at least three years.|cn
+151|dozens|许多；（一）打|___ of volunteers came to help clean up the beach.|cn
+152|minor|轻微的，次要的|The driver suffered only ___ injuries in the accident.|cn
+154|screamed|尖叫|She ___ when she saw the snake in the grass.|cn
+156|choked|窒息|He ___ on a piece of bread and had to drink some water.|cn
+157|automatic|自动的；无意识的|The doors are ___ and open when you stand in front of them.|cn
+159|investigated|侦查，调查|The police ___ the case for several months before making an arrest.|cn
+162|journalist|新闻记者|A young ___ interviewed the witnesses at the scene.|cn
+163|priority|优先事项，首要事情|Safety must always be the top ___ in any building project.|cn
+165|contradicted|相矛盾，相反；反驳|The witness ___ an earlier statement she had made to the police.|cn
+166|factual|事实的，真实的|A news report should be ___ and free from personal opinion.|cn
+168|instances|例子，事例|There have been several ___ of this kind of error in recent months.|cn
+169|(differ/differed)|相异；意见相左|People's opinions ___ widely on this issue.|cn
+170|conclusion|结论，推论|After weeks of discussion, they finally reached a ___ .|cn
+171|false|错误的，不真实的|The article contained several ___ claims that were later corrected.|cn
+172|minimum|最小值，最少量|The ___ age for joining the club is sixteen.|cn
+173|maximum|最大量，最大限度|The hall can hold a ___ of five hundred people.|cn
+175|(summed up)(summarized)|总结，概括|At the end of the meeting, the chairman ___ the main points.|let
+176|accurate|正确无误的，精确的|It is important to give an ___ description of what happened.|cn
+177|committed|尽心尽力的；承诺过的|She is a highly ___ teacher who spends hours preparing her lessons.|cn
+178|discrimination|歧视，区别对待|The company has strict policies against ___ in the workplace.|cn
+179|curiosity|好奇心，求知欲|Children learn best when they are driven by natural ___ .|cn
+180|journalism|新闻业，新闻工作|She decided to pursue a career in ___ after graduating.|cn
+181|solidarity|团结，齐心协力|The players hugged each other to show their ___ after winning the final.|cn
+182|BCE|公元前|The ancient Olympic Games began in 776 ___ in Greece.|cn
+183|participate|参加，参与|All students are encouraged to ___ in the school sports meeting.|cn
+185|compete|参加比赛；竞争|Small teams often find it hard to ___ with large clubs for sponsorship.|cn
+187|racial|种族的；种族间的|The club has strict rules against any form of ___ discrimination.|cn
+188|(diverse)(different)|多种多样的，不同的|The city is home to people from ___ cultural backgrounds.|let
+189|joint|联合的，共同的|The two schools launched a ___ project to promote youth sports.|cn
+190|motivate|激励，激发|Good coaches know how to ___ their players before a big match.|cn
+192|motto|格言，座右铭|“Never give up” has always been his ___ since he started training.|cn
+193|border|国界线|The river marks the ___ between the two provinces.|cn
+194|demonstrate|表现，表露；证实|The results clearly ___ that regular exercise improves mental health.|cn
+196|afterwards|以后，后来|We watched the opening ceremony and went for dinner ___ .|cn
+197|proceed|接着做，继而做|After a short break, the players ___ed to the next round of the tournament.|cn
+198|flame|火焰，火舌|The Olympic ___ was carried by a young athlete into the stadium.|cn
+199|applaud|称赞，赞许；鼓掌|The audience stood up to ___ the athletes as they entered the hall.|cn
+201|track and field|田径运动|She has been training for ___ events since she was ten.|cn
+202|consistent|一致的，始终如一的|His performance has been ___ throughout the whole season.|cn
+203|called on|正式邀请某人做某事|The coach ___ the fans to support the team in the final.|cn
+204|humanity|人类；人性；人道|The Olympic spirit is about bringing ___ together through sport.|cn
+207|trend|趋势，趋向|There is a growing ___ towards taking up sports later in life.|cn
+208|hurdle|跨栏赛；栏架；障碍|He fell at the first ___ but still managed to finish the race.|cn
+209|election|选举，推选；当选|The ___ of the new committee will take place next month.|cn
+210|advent|到来，出现|The ___ of streaming services has changed the way people watch sports.|cn
+211|faith|信心；宗教信仰|She never lost ___ in her ability, even after several defeats.|cn
+212|ambition|抱负，野心；追求的目标|His ___ is to compete in the Olympic Games one day.|cn
+213|identical|完全同样的|The two brothers wore ___ shirts to the match.|cn
+214|amateur|业余爱好者；业余的|He plays for an ___ team on weekends but trains like a professional.|cn
+215|gradually|逐渐地|The pain in his knee ___ disappeared after weeks of rest.|cn
+216|limit|限制；极限|There is a ___ to how fast a human can run.|cn
+217|limited|有限的|The tickets are ___ , so you should book early.|cn
+218|pour|倾倒；倾盆而下|Fans began to ___ into the stadium two hours before kick-off.|cn
+219|walking on air|欢天喜地|She was ___ after winning her first national title.|cn
+220|keep|正确客观地看待|It is important to ___ things in perspective.|cn
+221|opponent|对手；反对者|She shook hands with her ___ before the match began.|cn
+222|dignity|尊严；自尊|He accepted defeat with ___ and congratulated the winner.|cn
+223|unselfish|无私的，忘我的|Her ___ attitude has made her popular with teammates and coaches.|cn
+226|remark|谈论，言论；评论|His ___ about the opponent's age caused a lot of criticism.|cn
+227|idiom|习语，成语|“Break a leg” is an English ___ used to wish someone good luck.|cn
+228|found its way into|流传到，偶然来到|The old photograph eventually ___ the hands of a collector.|cn
+229|league|联赛；等级，级别|He has been playing in the top ___ for over a decade.|cn
+230|opposing|对抗的；相反的|The ___ team scored twice in the second half.|cn
+231|net|球网；网|The ball hit the ___ and went in.|cn
+232|moving the goalposts|改变条件（或规则）|Critics say the organizers keep ___ , making it harder for smaller clubs.|cn
+233|insurance|保险业；保险|Athletes often take out ___ against career-ending injuries.|cn
+234|salesman|售货员，推销员|A ___ persuaded him to buy a pair of running shoes he didn't need.|cn
+235|scored an own goal|进乌龙球；无意中做对自己不利的事|He ___ in the last minute and cost his team the match.|cn
+236|unintentionally|无意地，非故意地|She hit the ball ___ , but it still went over the line.|cn
+237|council|政务委员会，地方议会|The city ___ approved the building of a new sports centre.|cn
+239|backfired|产生事与愿违的不良后果|Their plan to intimidate the young player ___ when he scored twice.|cn
+240|ballpark|棒球场；变动范围|The new ___ will host both baseball and community events.|cn
+241|in the ballpark|差不多|The final cost was ___ of what we had originally estimated.|cn
+242|a ballpark estimate|大致的估计|Can you give me ___ of how many people will attend?|cn
+243|venue|活动场地|The ___ for the final was changed at the last minute.|cn
+244|curveball|曲线球|The pitcher threw a ___ that completely fooled the batter.|cn
+245|throws you a curveball|给某人出难题|Life often ___ , and athletes must learn to adapt.|cn
+246|handle|处理，应付；控制|She knows how to ___ pressure in the final minutes of a game.|cn
+247|three strikes and you are out|三振出局|In baseball, it is ___ if you miss three times.|cn
+248|fist|拳，拳头|He raised his ___ in celebration after crossing the finish line.|cn
+249|waist|腰，腰部|The injury left him with a sharp pain around his ___ .|cn
+250|below the belt|不公正的，伤人的|Making fun of an opponent's family is completely ___ .|cn
+251|cruel|刻毒伤人的，残酷的|It was a ___ remark, and the crowd immediately turned against him.|cn
+252|towel|毛巾，抹布|She threw her ___ into the ring after the third round.|cn
+253|throw in the towel|认输，承认失败|He refused to ___ even when he was two sets behind.|cn
+254|literally|真正地，确实地；按字面|He was ___ crying when he lifted the trophy.|cn
+255|iron|铁；熨斗|The old ___ gate of the stadium was replaced last year.|cn
+261|struck|突然想到|A wonderful idea ___ him while he was walking by the river.|cn
+262|struck|撞，碰|The ship ___ a rock near the coast and began to sink.|cn
+263|strike|罢工|Workers decided to ___ for better pay and shorter hours.|cn
+264|struck|侵袭|A powerful earthquake ___ the region last night.|cn
+265|struck|打动|The beauty of the landscape ___ him deeply.|cn
+266|employ|运用|The painter ___s bright colours to express a feeling of joy.|cn
+267|employ|雇用|The factory ___s more than three hundred workers.|cn
+270|decline|下降|The number of visitors began to ___ after the new manager took over.|cn
+271|decline|婉拒|She politely ___d the invitation to speak at the event.|cn
+274|grasp|理解|It took me several readings to ___ the central meaning of the poem.|cn
+275|grasp|抓紧|She ___ed the rope tightly and pulled herself up.|cn
+278|complex|复杂的|The ___ relationship between the two factors puzzled the researchers.|cn
+279|complex|建筑群|The new sports ___ includes a stadium, a swimming pool and several courts.|cn
+280|interpret|解释|Different readers may ___ the same poem in completely different ways.|cn
+281|interpret|口译|She ___ed for the foreign guests at the conference.|cn
+284|contradict|反驳|It is impolite to ___ your elders in public.|cn
+285|contradict|与……矛盾|The two reports ___ each other on several important points.|cn
+288|dimension|方面|The poem gains a new ___ when read in the context of the poet's life.|cn
+289|dimension|维度|The problem has three ___s: space, time and cost.|cn
+290|critical|批判性的|A good reader should take a ___ attitude towards what they read.|cn
+291|critical|关键的|Good timing is ___ to the success of the project.|cn
+292|critical|危急的|The patient was in ___ condition after the accident.|cn
+293|trap|使陷入困境|Several people were ___ped in the burning building.|cn
+294|trap|陷阱|The fox was caught in a ___ set by the farmer.|cn
+296|was trapped|卡住|Her long skirt ___ in the door and she could not move.|cn
+297|release|发布|The report was ___d to the public after months of delay.|cn
+298|release|释放|The prisoners were ___d at dawn.|cn
+299|release|发泄|She needed to ___ her anger in a healthy way.|cn
+302|extend|延长|The deadline was ___ed by two weeks because of the bad weather.|cn
+303|extend|延伸|The flat valley seems to ___ for miles and miles.|cn
+304|extend|扩大|The company plans to ___ its business into Asia.|cn
+307|witness|目击|She was a ___ to the accident on the main road.|cn
+308|witness|见证|The old tree has ___ed the happy childhood of generations.|cn
+311|absorb|理解|It took her a while to ___ the new information.|cn
+312|absorb|吸收|Plants ___ water through their roots.|cn
+313|absorb|全神贯注|She was completely ___ed in her book and didn't hear the bell.|cn
+322|limit|限制|The government plans to ___ carbon emissions.|cn
+323|limit|极限|There is a ___ to how fast a human can run.|cn
+325|pour|倾倒|Please ___ the hot water slowly into the cup.|cn
+326|pour|倾盆而下|It was ___ing with rain when we left the stadium.|cn
+329|rank|属于某等级|The team is currently ___ed second in the national league.|cn
+330|rank|把……分等级|Critics ___ed the film among the best of the year.|cn
+331|ranked|属于某等级|She was ___ among the top ten players in the world.|cn
+333|complained|抱怨|The coach ___ to the referee about the unfair decision.|cn
+335|portrayed|描绘|The portrait ___ the artist's mother at the age of thirty.|cn
+337|reflect|反映|Her paintings ___ her deep love of nature.|cn
+338|reflect|反思|He paused to ___ on what he had learned from the experience.|cn
+339|reflect|反射|The lake ___s the surrounding mountains.|cn
+343|observe|观察|Scientists ___ the behaviour of the animals in the wild.|cn
+344|observe|遵守|All drivers must ___ the speed limit.|cn
+345|observe|庆祝|People ___ the Spring Festival with family dinners and fireworks.|cn
+349|appreciate|欣赏|I really ___ the time you spent helping me.|cn
+350|appreciate|感激|We would ___ it if you could reply by Friday.|cn
+351|appreciate|理解|I ___ how difficult this decision must have been for you.|cn
+352|acknowledge|承认|He ___d that he had made a mistake.|cn
+353|acknowledge|感谢|The author ___d the help of her colleagues.|cn
+356|maintain|维持|It is important to ___ a healthy diet.|cn
+357|(maintain)(insist)|坚持认为，断言|He ___s that he was not in the building at the time.|cn
+358|maintain|保养|The car needs to be ___ed regularly.|cn
+361|yield|产生|The research ___ed surprising results.|cn
+362|yield|屈服|The government refused to ___ to the protesters' demands.|cn
+365|address|地址|Please write your name and ___ on the form.|cn
+366|address|处理|The report ___es the issue of climate change.|cn
+367|address|演讲|The president gave a short ___ to the nation.|cn
+370|land|陆地|The ship finally reached ___ after weeks at sea.|cn
+371|land|降落|The plane ___ed safely despite the fog.|cn
+374|line|排队|People were ___ing up outside the stadium.|cn
+375|line|台词|She forgot her ___s in the middle of the play.|cn
+377|figure|数字|The ___s in the report show a clear upward trend.|cn
+378|figure|人物|She is one of the most important ___s in modern art.|cn
+379|figure|身材|He keeps in good shape because he cares about his ___ .|cn
+380|figure|认为|I ___ that he must be tired after such a long trip.|cn
+382|matter|事情|It's a small ___ , so don't worry about it.|cn
+383|matter|物质|All living things are made of ___ .|cn
+384|matter|要紧|It doesn't ___ which road you take—both lead to the lake.|cn
+386|subject|主题|The ___ of the painting is the relationship between man and nature.|cn
+387|subject|科目|Science is my favourite ___ at school.|cn
+388|subject|易遭受……的|The coastal areas are ___ to frequent storms.|cn
+389|present|呈现|The gallery will ___ an exhibition of modern art next month.|cn
+390|present|礼物|She received a beautiful ___ for her birthday.|cn
+391|present|现在的|The ___ situation is much better than we expected.|cn
+393|strain|压力|The long journey put a great ___ on his health.|cn
+394|strain|拉伤|He ___ed a muscle during the match.|cn
+395|strain|使劲|She ___ed to hear what they were saying.|cn
+397|tender|温柔的|She gave the child a ___ smile.|cn
+398|tender|嫩的|The meat was so ___ that it melted in his mouth.|cn
+399|tender|疼痛的|His injured leg was still ___ to the touch.|cn
+400|delicate|精致的|The artist painted a ___ pattern of flowers on the vase.|cn
+401|delicate|脆弱的|The ___ ecosystem of the lake is easily damaged.|cn
+402|delicate|微妙的|The two countries are in a ___ situation.|cn
+403|minute|分钟|The meeting lasted only ten ___s.|cn
+404|minute|微小的|The ___ details of the painting can only be seen up close.|cn
+405|content|内容|The ___ of the letter was a complete surprise.|cn
+406|content|满足的|She seemed perfectly ___ with her quiet life.|cn
+409|practice|练习|Regular ___ is essential for improving any skill.|cn
+410|practice|实践|The theory sounds good, but it doesn't work in ___ .|cn
+411|practice|惯例|It is common ___ to shake hands when you meet someone.|cn
+412|resource|资源|The country is rich in natural ___s.|cn
+413|resource|应对办法|Reading is a valuable ___ for language learners.|cn
+414|approach|接近|The train was ___ing the station when I woke up.|cn
+415|approach|处理|We need a new way to ___ this problem.|cn
+416|approach|方法|This ___ to language learning focuses on speaking.|cn
+419|issue|问题|Climate change is a global ___ .|cn
+420|issue|发行|The magazine ___s a new edition every month.|cn
+421|issue|发布|The government ___d a statement on the new policy.|cn
+423|involved|涉及|The trial ___ thousands of people across the country.|cn
+424|involved|复杂的|The plot of the novel is quite ___ .|cn
+425|involve|涉及|The job will ___ some travel.|cn
+426|involve|使参与|Parents should ___ themselves in their children's education.|cn
+428|trace|追溯|We can ___ the history back several centuries.|cn
+429|trace|痕迹|The police found ___s of blood at the scene.|cn
+431|trace|追踪|The police ___d the suspect to a small hotel.|cn
+432|traced|追踪|The police ___ the suspect to a small hotel.|cn
+433|link|联系|There is a clear ___ between smoking and lung cancer.|cn
+434|link|连接|The new bridge ___s the two sides of the river.|cn
+437|balance|平衡|It is important to ___ work and rest.|cn
+438|balance|余额|She checked her bank ___ online.|cn
+439|balance|平衡|The ___ between work and life is hard to maintain.|cn
+440|balanced|平衡的|She maintains a ___ diet.|cn
+442|sharp|锋利的|The knife is very ___ .|cn
+443|sharp|急剧的|There was a ___ rise in prices last year.|cn
+444|sharp|敏锐的|She has a ___ mind and learns quickly.|cn
+445|sharp|（时刻）整|The meeting will start at eight o'clock ___ .|cn
+446|sharply|急剧地|Prices rose ___ last year.|cn
+447|sharply|敏锐地|She spoke ___ to the reporters.|cn
+448|sink|下沉|The sun ___s slowly behind the mountains in the evening.|cn
+449|sink|水槽|She washed the vegetables in the kitchen ___ .|cn
+450|sank|下沉|The ship ___ to the bottom of the sea.|cn
+451|sank|下降|His spirits ___ when he heard the news.|cn
+452|sunk|下沉|The ship has ___ to the bottom of the sea.|cn
+455|possession|拥有|The team lost ___ of the ball twice in the first half.|cn
+456|possession|财产|He lost all his ___s in the fire.|cn
+457|possess|拥有|She ___es a rare talent for music.|cn
+458|(possessed/possesses)|拥有|He ___ a great deal of courage.|cn
+460|struck|袭击|The area was ___ by a powerful storm.|cn
+461|restore|恢复|The old painting was carefully ___d to its original condition.|cn
+464|charge|指控|The police ___d him with theft.|cn
+465|charge|充电|I need to ___ my phone before we leave.|cn
+466|charge|收费|The hotel ___s extra for breakfast.|cn
+470|hold|举行|The school will ___ a sports meeting next week.|cn
+471|holds|握住|She ___ her mother's hand tightly.|cn
+472|hold|容纳|The hall can ___ five hundred people.|cn
+476|spare|空闲的|What do you do in your ___ time?|cn
+477|spare|抽出|Can you ___ a few minutes to talk?|cn
+478|spare|备用的|I always keep a ___ key in my bag.|cn
+480|stand|忍受|I can't ___ the noise any longer.|cn
+481|stand|矗立，坐落|The old castle ___s on a hill overlooking the village.|cn
+482|stand|看台|We watched the match from the ___s.|cn
+486|follow|遵循|All members must ___ the rules of the club.|cn
+487|follow|跟随|The dog ___ed me all the way home.|cn
+488|follow|理解|I don't quite ___ your argument.|cn
+492|set|设置|She ___ the alarm for six o'clock.|cn
+493|set|放置|He ___ the box on the table.|cn
+494|set|一套|The box contains a complete ___ of tools.|cn
+495|set|使处于|The news ___ her mind at ease.|cn
+496|set|（太阳）落下|The sun ___s early in winter.|cn
+497|critically|批判性地；危急地|The report examines the issue ___ , pointing out both strengths and weaknesses.|cn
+498|criticism|批评，指责|The new policy drew sharp ___ from both sides of the debate.|cn
+499|criticize|批评，批判|It is easy to ___ others, but hard to accept criticism yourself.|cn
+501|constructive|建设性的|She offered ___ feedback rather than simply complaining.|cn
+502|minority|少数派；少数民族|The decision was opposed by a small ___ of members.|cn
+503|investigation|调查，侦查|A full ___ into the accident is now under way.|cn
+504|investigator|调查者，侦查员|The chief ___ interviewed every witness at the scene.|cn
+505|absorbed|全神贯注的|She was so ___ in her book that she didn't hear the bell ring.|cn
+507|priority|优先事项；优先权|Safety must remain the top ___ in any building project.|cn
+508|contradictory|相互矛盾的|The two reports paint ___ pictures of what happened.|cn
+509|contradiction|矛盾，对立|There is a clear ___ between his public statements and his private actions.|cn
+510|different|不同的|People from ___ cultural backgrounds may interpret the same gesture differently.|cn
+511|differently|不同地|The same word can be pronounced ___ in different regions.|cn
+512|difference|差异，不同|The main ___ between the two plans is the cost.|cn
+513|conclusive|决定性的，确凿的|The evidence was not ___ enough to secure a conviction.|cn
+514|conclude|推断出，断定；结束|From the data, we can ___ that the treatment is effective.|cn
+515|(accurately)(precisely)|精确地，准确无误地|The witness described the suspect's appearance very ___.|cn
+516|accuracy|准确性，精确度|The ___ of the report was questioned by several experts.|cn
+517|curious|好奇的|Children are naturally ___ about the world around them.|cn
+518|curiously|好奇地|She looked at the painting ___ , trying to work out its meaning.|cn
+519|commitment|承诺；献身，投入|The project requires a long-term ___ from everyone involved.|cn
+521|professional|专业的；专业人员|The photographs were taken by a ___ , not an amateur.|cn
+522|professionally|专业地|The event was organized very ___ .|cn
+523|edition|版本；版次|This is the first ___ of the book, published in 1925.|cn
+524|editor|编辑，编者|The ___ decided to cut the final chapter for length.|cn
+525|interaction|互动，交流|Positive ___ between cultures is essential for peace.|cn
+526|interactive|互动的|The museum features ___ exhibits designed for children.|cn
+527|persuasion|说服，劝说|It took a great deal of ___ to get him to change his mind.|cn
+528|persuasive|有说服力的|Her argument was so ___ that even her opponents were convinced.|cn
+529|advertisement|广告|The ___ for the new phone appeared in every major newspaper.|cn
+530|advertising|广告业；做广告|She works in ___ and spends her days designing campaigns.|cn
+531|advertise|做广告，登广告|The company decided to ___ its new product on social media.|cn
+532|advertiser|广告商|Several major ___s withdrew from the platform after the scandal.|cn
+533|psychological|心理的；心理学的|The injury had a deep ___ effect on the athlete.|cn
+534|psychologist|心理学家|A sports ___ helped the team deal with the pressure of the final.|cn
+535|psychology|心理学|She studied ___ at university before becoming a coach.|cn
+536|memorial|纪念的；纪念碑|A ___ was built in honour of the players who lost their lives.|cn
+537|memorize|记住，熟记|Actors must ___ their lines before the first rehearsal.|cn
+538|memory|记忆力；回忆|She has an excellent ___ for names and faces.|cn
+542|invisible|看不见的|The damage to the cells was ___ to the naked eye.|cn
+556|struck|划（火柴）|He ___ a match and lit the candle.|cn
+557|struck|报时|The clock ___ eight just as we sat down to dinner.|cn
+559|wind|上发条|You must ___ this clock once a day.|cn
+560|wound|卷缠，缠绕|The sailor expertly ___ the ropes around the deck.|cn
+561|wind|蜿蜒|The path ___s its way through the crowded market.|cn
+562|wander|（思想）开小差|People's attention ___s constantly during a long speech.|cn
+566|toast|烤面包片|They planned to make French ___ and chicken porridge for breakfast.|cn
+567|dominate|支配，控制|Food webs may be ___d by many weak links, which is more stable over time.|cn
+568|carve|侵蚀；冲刷|The river had ___d a deep valley through the rock over centuries.|cn
+569|barren|没有成果的，徒劳的|The negotiations proved ___ , and no agreement was reached.|cn
+571|soon afterwards|不久以后|The accident happened, and ___ the police arrived.|cn
+572|amateurs|业余爱好者|Several ___ took part in the race.|cn
+574|ambitious|有雄心的，宏大的|She is very ___ and wants to become a manager.|cn
+575|ambition to|做某事的抱负|Her ___ become a doctor drove her to study hard.|cn
+576|ankles|踝，踝关节|She twisted both ___ while running.|cn
+577|twisted her ankle|扭伤脚踝|She ___ during the match.|cn
+579|a round of applause|一阵掌声|The performance ended with ___.|cn
+580|border|边界；国界；分界线|They crossed the ___ into Mexico.|cn
+581|push the boundaries of|突破……的界限|Scientists are trying to ___ science.|cn
+582|celebrities|名人|Many ___ attended the charity event.|cn
+583|one celebrity|一位名人|Only ___ showed up at the party.|cn
+584|chairmen|主席|Two ___ were elected at the meeting.|cn
+585|chaired|主持|She ___ the meeting yesterday.|cn
+586|cheeks|面颊|Tears rolled down her ___.|cn
+587|on the cheek|在脸颊上|He kissed her ___.|cn
+588|chests|胸部；箱子|Several ___ were stored in the room.|cn
+589|to his chest|抱在胸前|He held the letter ___.|cn
+590|competition|比赛；竞争|The ___ was fierce.|cn
+591|with|与……竞争|Small shops find it hard to compete ___ large supermarkets.|cn
+592|for|为……竞争|They are competing ___ the first prize.|cn
+593|consistency|一致性|His ___ impressed the coach.|cn
+594|with|与……一致|Her actions are consistent ___ her words.|cn
+595|in|在……方面始终如一|He is consistent ___ his efforts.|cn
+596|constitutional|宪法的|The court ruled that the law was not ___.|cn
+597|has a strong constitution|体格强健|He rarely gets ill because he ___.|cn
+598|demonstration|示威，演示|They held a ___ against the new policy.|cn
+599|how to|如何|The teacher demonstrated ___ solve the problem.|cn
+600|dignified|有尊严的，庄重的|She gave a ___ response.|cn
+601|with dignity|有尊严地|He accepted defeat ___.|cn
+602|diversity|多样性|The city is known for its cultural ___.|cn
+603|a diversity of|各种各样的|The library offers ___ books.|cn
+604|elect|选举|They will ___ a new leader next week.|cn
+605|run for election|参加竞选|She decided to ___.|cn
+606|faithful|忠诚的|He is a ___ friend.|cn
+607|in|信任|I have great faith ___ his ability.|cn
+608|to|忠于|She is faithful ___ her husband.|cn
+609|fellows|同伴|He is friendly to his ___.|cn
+610|fellow students|同学|He often helps his ___.|cn
+611|gradual|逐渐的|There has been a ___ improvement.|cn
+613|half-marathons|半程马拉松|She has run several ___.|cn
+614|run a half-marathon|跑半程马拉松|He plans to ___ next month.|cn
+615|humane|人道的，仁慈的|We should treat animals in a ___ way.|cn
+617|identically|完全相同地|The twins were ___ dressed.|cn
+618|to|与……相同|Your answer is identical ___ mine.|cn
+619|with|与……相同|Her opinion is identical ___ his.|cn
+620|jointly|共同地，联合地|The project was ___ funded by two companies.|cn
+621|a joint effort|共同努力|Success depends on ___.|cn
+622|(kept/keeps)|保持|She ___ the result in perspective.|cn
+623|in perspective|客观地|We should keep the bad news ___.|cn
+625|to|把……限制在|Please limit your speech ___ five minutes.|cn
+626|within limits|在一定范围内|You can spend money ___.|cn
+627|marathons|马拉松|He has run three ___.|cn
+628|a marathon meeting|马拉松式的会议|It was ___.|cn
+629|motivation|动机，动力|What is your ___ for learning English?|cn
+630|to|激励某人做|The teacher motivated us ___ study harder.|cn
+631|by|受……驱动|He is motivated ___ a desire to succeed.|cn
+632|(oppose/opposed)|反对|Many people ___ the new plan.|cn
+633|to|反对|She is opposed ___ the idea.|cn
+635|participation|参与|His ___ in the activity was appreciated.|cn
+636|in|参加|Everyone should participate ___ the discussion.|cn
+638|into|倒入|He poured the milk ___ the glass.|cn
+639|pouring down|下大雨|It was ___ all night.|cn
+640|proceeded|继续进行|After a break, they ___ to the next item.|cn
+641|to|接着做|We will proceed ___ the next question.|cn
+642|with|继续做|They decided to proceed ___ the plan.|cn
+643|races|种族|People of all ___ should be treated equally.|cn
+644|Racial discrimination|种族歧视|___ is illegal.|cn
+646|among|跻身……之列|He ranks ___ the best players.|cn
+647|as|被列为|The city ranks ___ a top tourist destination.|cn
+648|relayed|转达|The message was ___ to the team.|cn
+649|to|转达给|Please relay the news ___ your parents.|cn
+650|sessions|一段时间，会议|The training ___ are held every week.|cn
+651|in session|在开会|The court is ___.|cn
+652|in solidarity with|与……团结一致|They marched ___ the workers.|cn
+653|in solidarity|团结一致|We stand ___ with them.|cn
+656|trendy|时髦的|She wears ___ clothes.|cn
+657|(towards/toward)|趋向|There is a trend ___ healthier eating.|cn
+658|unselfishly|无私地|He acted ___ to help others.|cn
+659|unselfishness|无私|Her ___ impressed everyone.|cn
+665|automatically|自动地|The doors open ___ when you stand in front of them.|cn
+666|barking|吠叫|The ___ dogs kept us awake all night.|cn
+667|(baths/bathtubs)|洗澡，浴缸|The hotel has two ___ on the ground floor.|cn
+668|committed|尽心尽力的|She is ___ to improving the service.|cn
+669|to|致力于|She is committed ___ improving the service.|cn
+670|brought to light|揭露|A reporter ___ the truth about the accident.|cn
+671|came to light|曝光|The facts ___ after the investigation.|cn
+672|carpets|地毯|They bought several ___ for the new house.|cn
+673|a carpet of leaves|一层厚厚的落叶|The ground was covered with ___.|cn
+674|choking|哽咽|My voice was ___ with emotion.|cn
+675|choked|哽咽的|I said in a ___ voice.|cn
+676|cigarettes|香烟|He smoked two ___ and left.|cn
+677|came about|发生|The change ___ quite suddenly.|cn
+678|come about|发生|It is not easy to see how such changes ___ in a short time.|cn
+680|commitment|承诺，投入|She showed great ___ to the project.|cn
+683|under construction|在建造中|The bridge is ___.|cn
+685|contradicts|与……矛盾|His behaviour ___ his promise.|cn
+696|discriminate|歧视|We must not ___ against anyone.|cn
+697|dozens of|许多|___ volunteers came to help.|cn
+698|two dozen|两打|She bought ___ eggs.|cn
+700|extension|延长的期限|The ___ of the deadline gave us more time.|cn
+701|extensive|广泛的|The research was ___.|cn
+703|facts|事实|The ___ speak for themselves.|cn
+704|falsely|错误地|He was ___ accused.|cn
+705|false|错误的|The alarm was a ___ one.|cn
+706|for instance|例如|Many fruits, ___, are rich in vitamins.|cn
+707|an instance of|……的一个例子|This is ___ brave behaviour.|cn
+713|maximize|使最大化|We need to ___ efficiency.|cn
+715|minimize|使最小化|We should ___ the risk.|cn
+719|prioritize|优先处理|We need to ___ our tasks.|cn
+722|screaming|尖叫|The child was ___ for help.|cn
+724|sum|金额|A large ___ of money was donated.|cn
+725|sum up|总结|To ___, the project was a success.|cn
+727|trapping|困住|They are ___ the animals for research.|cn
+728|advocates|提倡|She ___ protecting the environment.|cn
+729|advocate|拥护者|He is an ___ of reform.|cn
+730|allowance|津贴，零花钱|His parents give him a monthly ___.|cn
+731|allow|允许|They ___ us to leave early.|cn
+732|aside from|除……以外|___ the ending, I liked the poem.|cn
+733|(sets aside)(spares)|留出，腾出（时间）|She ___ time for reading every day.|let
+736|bent|决意|She was ___ on winning.|cn
+737|bend|屈服，顺从|He refused to ___ to their demands.|cn
+738|blamed|被责怪|He was ___ for the delay.|cn
+739|to blame|应受责备|Who is ___ for the mistake?|cn
+740|broken with|破除|The poet has ___ tradition.|cn
+741|break with|与……终止关联|He decided to ___ the past.|cn
+742|caged|关在笼中的|The ___ bird sang sadly.|cn
+743|cages|笼子|The zoo has several ___.|cn
+745|cast as|选派扮演|She was ___ the queen.|cn
+746|characterized|以……为特征|The region is ___ by its mild climate.|cn
+747|characteristic|典型的|It is ___ of him to be late.|cn
+748|claimed|声称|He ___ to have seen the accident.|cn
+749|claim|声明，索赔|She made a ___ for compensation.|cn
+750|clue|线索|The police found a ___ to the mystery.|cn
+751|clues|线索|There are several ___ in the text.|cn
+753|complexity|复杂性|The ___ of the system puzzled us.|cn
+754|Confucianism|儒学|___ has influenced Chinese culture.|cn
+755|Confucian|儒家的|He studied ___ thought.|cn
+756|constantly|不断地|The baby cried ___.|cn
+757|constant|不断的|She lives in ___ fear.|cn
+760|dare|敢于|He didn't ___ to ask.|cn
+761|daring|大胆的|She made a ___ attempt.|cn
+762|debt|债务|He is deeply in ___.|cn
+763|debts|债务|He paid off all his ___.|cn
+764|detected|发现|The police ___ the fraud.|cn
+767|dig up|搜集|They plan to ___ more information.|cn
+769|dimensional|……维的|It is a three-___ model.|cn
+772|district|区|He lives in a quiet ___.|cn
+773|districts|区|There are several ___ in the city.|cn
+774|encountered|遭遇|We ___ many difficulties.|cn
+775|encounter|相遇|It was an unexpected ___.|cn
+776|entitled|题为|The book is ___ "Poetry".|cn
+777|to|有权享有|You are entitled ___ a discount.|cn
+778|era|时代|We live in a new ___.|cn
+779|eras|时代|The museum covers several ___.|cn
+781|frosty|结霜的|It was a ___ morning.|cn
+782|frozen|结冰的|The lake is ___.|cn
+783|freezing|极冷的|It is ___ cold outside.|cn
+786|hence|因此|It was raining, ___ the delay.|cn
+787|ideal|理想的|This is an ___ place for a picnic.|cn
+788|ideally|理想情况下|___, we should leave early.|cn
+792|industrialized|工业化的|It is a highly ___ country.|cn
+793|inner|内心的|She found ___ peace.|cn
+797|liberties|自由权|Civil ___ are protected by law.|cn
+799|logically|合乎逻辑地|He argued ___.|cn
+800|made allowance for|考虑到|We ___ delays.|cn
+801|make allowance for|体谅|We must ___ his youth.|cn
+802|mist|薄雾|The valley was covered in ___.|cn
+803|misty|多雾的|It was a ___ morning.|cn
+804|novelist|小说家|She is a famous ___.|cn
+805|novel|小说|He wrote a historical ___.|cn
+806|numerous|众多的|There are ___ errors in the report.|cn
+807|perceived|被视为|He is ___ as a leader.|cn
+808|perception|看法|The public's ___ has changed.|cn
+809|reality|现实|In ___, it is more difficult.|cn
+811|remote|偏远的|They live in a ___ village.|cn
+812|remotely|远程地|He works ___.|cn
+817|rhyme|押韵|The poem has a regular ___.|cn
+818|rhyming|押韵的|The ___ words are easy to remember.|cn
+819|rigid|死板的|The rules are too ___.|cn
+820|rigidly|严格地|The rules are ___ enforced.|cn
+830|unforgiving|不宽容的|The weather was ___.|cn
+831|forgiving|宽容的|She is a ___ person.|cn
+832|vitality|活力|She is full of ___.|cn
+833|vital|至关重要的|It is ___ that we act now.|cn
+834|ambitious|有雄心的|He is an ___ young man.|cn
+837|Apparently|显然|___, she was not happy.|cn
+839|architect|建筑师|She is a famous ___.|cn
+840|arranged|安排|They ___ a meeting for Monday.|cn
+841|arrangement|安排|The ___ of the furniture is pleasing.|cn
+842|as opposed to|相对于|I prefer tea ___ coffee.|cn
+843|opposed to|反对|She is ___ the plan.|cn
+846|was down to|由……造成|The delay ___ the bad weather.|cn
+848|butcher's|肉铺|He bought meat at the ___.|cn
+849|butchers|肉贩|There are two ___ in the street.|cn
+851|campaign|运动|They launched a ___ against pollution.|cn
+852|campaigning|发起运动|They are ___ for better roads.|cn
+854|civilians|平民|Many ___ were affected by the war.|cn
+855|civil|公民的|The country is in a state of ___ war.|cn
+856|clothing|衣服（总称）|She bought a new item of ___.|cn
+857|clothes|衣服|Her ___ were wet.|cn
+858|comprehensive|全面的|The report gives a ___ analysis.|cn
+859|comprehension|理解|Reading ___ is important.|cn
+860|crisis|危机|The country is facing a financial ___.|cn
+861|crises|危机|Several ___ have occurred.|cn
+864|crops|庄稼|The farmers grow ___.|cn
+865|crop|收成|This year's ___ was good.|cn
+866|decade|十年|This happened over a ___ ago.|cn
+867|decades|十年|For ___, the building stood empty.|cn
+872|dominated|由……主导|The skyline is ___ by tall buildings.|cn
+873|dominant|主导的|She has a ___ personality.|cn
+874|emperor|皇帝|The ___ ruled for forty years.|cn
+875|emperors|皇帝|Many ___ were buried there.|cn
+876|employed|被雇用|She is ___ as a teacher.|cn
+877|employees|雇员|The ___ are on strike.|cn
+879|(enormously)(extremely)|极其|The film was ___ popular.|cn
+881|essential|必不可少的|It is ___ to follow the rules.|cn
+882|exhibition|展览|They held an ___ of modern art.|cn
+883|exhibits|展品|The museum displayed rare ___.|cn
+884|exposed|暴露|The painting was ___ to sunlight.|cn
+885|exposure|暴露|Long ___ to light damaged it.|cn
+886|gallery|画廊|We visited an art ___.|cn
+887|galleries|画廊|There are several ___ in the city.|cn
+888|garlic|大蒜|She added a clove of ___.|cn
+889|go about|着手|How do you ___ solving this?|cn
+890|historic|有历史意义的|It was a ___ event.|cn
+891|historical|历史的|The film is based on ___ facts.|cn
+892|in her own right|凭自身的资格|She is an artist ___.|cn
+893|insight|洞察力|The book gives an ___ into his life.|cn
+894|insightful|有洞察力的|Her comment was very ___.|cn
+895|inspection|检查|The school had an ___ yesterday.|cn
+896|inspect|检查|The officer came to ___ the building.|cn
+897|landscape|风景|The ___ is beautiful.|cn
+898|landscapes|风景|He painted several ___.|cn
+900|liberated|被解放|The city was ___ in 1945.|cn
+903|mushrooms|蘑菇|She picked some ___.|cn
+907|outstanding|杰出的|He made an ___ contribution.|cn
+908|outstandingly|出色地|She performed ___.|cn
+909|overall|全面的|The ___ performance was good.|cn
+912|political|政治的|He is a ___ leader.|cn
+913|politics|政治|She studied ___ at university.|cn
+914|pond|池塘|There is a ___ in the garden.|cn
+915|ponds|池塘|The park has several ___.|cn
+916|precision|精确，精确度|The ___ of the measurement is important.|cn
+917|precise|精确的|He gave a ___ description of the suspect.|cn
+918|rare|稀少的|This is a ___ species.|cn
+919|rarely|很少|She ___ visits the city.|cn
+920|raw|未加工的|The ___ materials are expensive.|cn
+922|sail|航行|They will ___ across the ocean.|cn
+923|sailor|水手|He is an experienced ___.|cn
+925|set in|以……为背景|The story is ___ Paris.|cn
+926|shade|阴凉处|They sat in the ___ of a tree.|cn
+927|shady|阴凉的|It was a ___ spot.|cn
+928|soldiers|士兵|Many ___ were wounded.|cn
+929|speak volumes about|充分说明|Her actions ___ her character.|cn
+932|structure|结构|The ___ of the essay is clear.|cn
+933|structural|结构的|There are ___ problems.|cn
+934|temples|庙宇|The area has many ancient ___.|cn
+936|toasts|祝酒|They proposed two ___ to the winner.|cn
+938|visual|视觉的|The ___ effects were amazing.|cn
+939|vivid|生动的|She gave a ___ description.|cn
+940|vividly|生动地|I remember it ___.|cn
+941|waged|发动|They ___ a campaign against poverty.|cn
+942|wages|工资|His ___ are paid weekly.|cn
+944|wandering|漫步的|The ___ dog looked lost.|cn
+945|winds|蜿蜒|The path ___ through the hills.|cn
+946|winding|蜿蜒的|It is a ___ road.|cn
+947|worthy|值得的|The book is ___ of reading.|cn
+948|worth|值得的|The book is ___ reading.|cn
+949|abandon|放弃，抛弃|They had to ___ the car in the snow and walk home.|cn
+950|absolute|绝对的，完全的|She has ___ trust in her best friend.|cn
+951|abstract|抽象的|The concept of freedom is too ___ for young children to understand.|cn
+952|academic|学术的|His ___ performance has improved greatly this term.|cn
+953|accelerate|加速|The government plans to ___ the pace of economic reform.|cn
+954|access|通道；访问|Students have free ___ to the library's online resources.|cn
+955|accommodate|容纳|The new hall can ___ up to two thousand people.|cn
+956|accompany|陪伴|Her mother will ___ her to the interview tomorrow.|cn
+957|accomplish|完成|They managed to ___ the task ahead of schedule.|cn
+958|accumulated|积累|Dust had ___ on the shelves for years.|cn
+959|accused|指控|He was ___ of stealing confidential documents.|cn
+960|achieve|实现，取得|She worked hard to ___ her goal of becoming a doctor.|cn
+961|acquire|获得|Children ___ language through interaction with others.|cn
+962|adapt|适应|It took him a while to ___ to the new environment.|cn
+963|adequate|充足的|The old computer system is no longer ___ for our needs.|cn
+964|adjust|调整|You need to ___ the mirror before you start driving.|cn
+965|administration|管理；行政|She works in the ___ department of the hospital.|cn
+966|admire|钦佩|I really ___ her courage in the face of danger.|cn
+967|admitted|承认|He finally ___ that he had made a serious mistake.|cn
+968|advance|推进；前进|Technology continues to ___ at an amazing speed.|cn
+969|advantage|优势|Living near the school gives her a big ___ over the others.|cn
+970|adventure|冒险|Their trip across the desert turned into a real ___.|cn
+971|affected|影响|The bad weather seriously ___ the harvest this year.|cn
+972|afford|负担得起|We can't ___ to buy a new car right now.|cn
+973|aggressive|好斗的；有进取心的|The company adopted an ___ marketing strategy.|cn
+974|altered|改变|The design has been ___ to suit local tastes.|cn
+975|alternative|替代的|Is there any ___ solution to this problem?|cn
+976|analyze|分析|Scientists carefully ___ the data before drawing conclusions.|cn
+977|ancient|古代的|The museum houses many ___ treasures from the region.|cn
+978|announce|宣布|The school will ___ the exam results next Monday.|cn
+979|annual|年度的|The company holds its ___ meeting every March.|cn
+980|anticipate|预期|We ___ a large crowd at the concert tonight.|cn
+981|anxiety|焦虑|His ___ before the interview was obvious to everyone.|cn
+982|apologize|道歉|You should ___ to her for what you said.|cn
+983|appointed|任命|She was ___ as the new manager last week.|cn
+984|appropriate|适当的|Casual clothes are not ___ for such a formal occasion.|cn
+985|approved|批准|Her parents finally ___ of her decision to study abroad.|cn
+986|approximately|大约|The journey takes ___ three hours by train.|cn
+987|arbitrary|任意的|The decision seemed completely ___ to the staff.|cn
+988|arose|出现|New problems ___ as the project progressed.|cn
+989|artificial|人造的|The lake is actually ___ , not natural.|cn
+990|assigns|分配|The teacher ___ each of us a different topic.|cn
+991|associate|联系|People often ___ this city with beautiful gardens.|cn
+992|assume|假定|I ___ you have already read the report.|cn
+993|(assure)(promise)|保证，使确信|I ___ you that everything will be ready on time.|cn
+994|(astonished)(amazed)|使惊讶，使惊奇|Her sudden success ___ all her classmates.|let
+995|atmosphere|气氛|The restaurant has a warm and friendly ___ .|cn
+996|attach|连接|Please ___ the file to your email before sending it.|cn
+997|attained|达到|He finally ___ his goal after years of effort.|cn
+998|attitude|态度|Her positive ___ towards life inspires everyone around her.|cn
+999|attracted|吸引|The exhibition ___ thousands of visitors last month.|cn
+1000|authority|权威；当局|The local ___ has promised to repair the road.|cn
+1001|available|可用的|No tickets are ___ for tonight's concert.|cn
+1002|avoid|避免|You should ___ making the same mistake again.|cn
+1003|aware|意识到的|He was not ___ of the danger he was in.|cn
+1004|awkward|尴尬的|There was an ___ silence after she left the room.|cn
+1005|bargain|讨价还价|She loves to ___ at the local market.|cn
+1006|basis|基础|Trust is the ___ of any good relationship.|cn
+1007|battery|电池|My phone's ___ dies very quickly in cold weather.|cn
+1008|benefits|好处|Regular exercise has many health ___.|cn
+1009|betrayed|背叛|She felt ___ when her closest friend lied to her.|cn
+1010|binds|约束|The contract ___ both parties to the agreement.|cn
+1011|blank|空白的|She stared at the ___ page, unable to write anything.|cn
+1012|blast|爆炸|The ___ destroyed several buildings near the bridge.|cn
+1013|blend|混合|The tea is a ___ of several different herbs.|cn
+1014|bold|大胆的|It was a ___ decision to leave his stable job.|cn
+1015|bond|纽带|There is a strong ___ between the two sisters.|cn
+1016|boost|促进|The new policy aims to ___ local tourism.|cn
+1017|border|边界|They crossed the ___ between the two countries at night.|cn
+1018|bore|使厌烦|The long lecture began to ___ most of the students.|cn
+1019|borrow|借|Can I ___ your pen for a moment?|cn
+1020|bounced|弹跳|The ball ___ off the wall and hit the player.|cn
+1021|brilliant|出色的|She came up with a ___ idea to solve the problem.|cn
+1022|broadcast|广播|The match will be ___ live on television tonight.|cn
+1023|bumped|碰撞|He accidentally ___ into a pole while texting.|cn
+1024|burden|负担|Financial ___ can cause a lot of stress in a family.|cn
+1025|bureau|局|She works for the city ___ of tourism.|cn
+1026|burst|爆裂|The balloon ___ with a loud noise.|cn
+1027|bury|埋葬|The dog likes to ___ bones in the garden.|cn
+1028|calculate|计算|Can you ___ how much the trip will cost in total?|cn
+1029|(canceled/cancelled)|取消|The flight was ___ because of the heavy storm.|cn
+1030|candidate|候选人|Each ___ was asked to give a short speech.|cn
+1031|capable|有能力的|She is fully ___ of running the department on her own.|cn
+1032|capacity|容量|The stadium has a ___ of about sixty thousand.|cn
+1033|captured|捕获；吸引|The photo ___ the beauty of the sunset perfectly.|cn
+1034|carbon|碳|We should try to reduce our ___ footprint.|cn
+1035|casual|随意的|He wore a ___ jacket and jeans to the party.|cn
+1036|category|类别|These books belong to a different ___ .|cn
+1037|caters|迎合|The hotel ___ mainly to business travellers.|cn
+1038|cause|原因|Investigators are still trying to determine the ___ of the fire.|cn
+1039|ceased|停止|The company ___ all operations in the region last year.|cn
+1040|celebrate|庆祝|We ___ her birthday with a small dinner party.|cn
+1041|ceremony|仪式|The wedding ___ will be held in the garden.|cn
+1042|certificate|证书|She received a ___ after completing the course.|cn
+1043|challenge|挑战|Learning a new language is always a ___ .|cn
+1044|channel|频道|The news ___ reported the story first.|cn
+1045|chapter|章节|The first ___ of the book introduces the main character.|cn
+1046|charities|慈善|She donates regularly to several local ___.|cn
+1047|chart|图表|The ___ shows a steady rise in sales over the past year.|cn
+1048|chased|追逐|The dog ___ the ball across the field.|cn
+1049|cheating|欺骗|Anyone caught ___ on the exam will be disqualified.|cn
+1050|chemical|化学的|The factory was fined for releasing ___ waste into the river.|cn
+1051|cherish|珍惜|I will always ___ the memories of my childhood.|cn
+1052|chief|主要的|Our ___ concern is the safety of the students.|cn
+1053|circumstances|情况|Under no ___ should you open the door to strangers.|cn
+1055|classic|经典的|This novel is considered a ___ of modern literature.|cn
+1056|clause|条款|Please read every ___ of the contract carefully.|cn
+1057|client|客户|The lawyer met her ___ to discuss the case.|cn
+1058|climate|气候|The ___ in this region is mild all year round.|cn
+1059|clung|紧握；坚持|She ___ to the hope that her son was still alive.|cn
+1060|cluster|簇|A ___ of stars appeared in the night sky.|cn
+1061|coach|教练|The ___ encouraged the team before the final match.|cn
+1062|(collapsed)(came down)|倒塌，崩溃|The old bridge ___ under the weight of the truck.|let
+1063|colleagues|同事|She gets along well with all her ___.|cn
+1064|collecting|收集|He has been ___ stamps since he was a child.|cn
+1065|columns|柱子|The ancient temple was supported by stone ___.|cn
+1066|combat|战斗|The government launched a campaign to ___ air pollution.|cn
+1067|combines|结合|The course ___ theory with practical training.|cn
+1068|command|命令|The officer gave the ___ to advance.|cn
+1069|comment|评论|The manager refused to ___ on the rumours.|cn
+1070|commercial|商业的|The film was a huge ___ success.|cn
+1071|commodity|商品|Clean water is a precious ___ in many parts of the world.|cn
+1072|communicate|交流|We ___ mainly by email these days.|cn
+1073|community|社区|The whole ___ came together to help the flood victims.|cn
+1074|compact|紧凑的|The camera is small and ___ , perfect for travel.|cn
+1075|compare|比较|If you ___ the two plans, you will see the difference.|cn
+1076|compensate|补偿|The company agreed to ___ the customers for their losses.|cn
+1077|competent|有能力的|She is a highly ___ teacher with years of experience.|cn
+1078|complicated|复杂的|The instructions were too ___ for me to follow.|cn
+1079|compliment|赞美|He paid her a nice ___ on her new dress.|cn
+1080|comply|遵守|All staff must ___ with the safety regulations.|cn
+1081|composed|组成|The committee is ___ of ten members.|cn
+1082|compromise|妥协|Both sides had to make a ___ to reach an agreement.|cn
+1083|conceal|隐藏|He tried to ___ his disappointment behind a smile.|cn
+1084|concentrate|集中|It's hard to ___ on my work with all this noise.|cn
+1085|concern|关心；担忧|There is growing ___ about the effects of climate change.|cn
+1086|condemn|谴责|World leaders were quick to ___ the attack.|cn
+1087|condition|条件；状况|The car is still in excellent ___ .|cn
+1088|conducted|进行|The researchers ___ a series of experiments last year.|cn
+1089|confessed|承认|He finally ___ to breaking the window.|cn
+1090|confidence|信心|She spoke with great ___ in front of the audience.|cn
+1091|confined|限制|The injury ___ him to bed for two weeks.|cn
+1092|confirm|确认|Please ___ your booking by email before Friday.|cn
+1093|confront|面对|She had to ___ her fear of public speaking.|cn
+1094|confuse|使困惑|The complicated rules often ___ new players.|cn
+1095|(Congress/the Congress)|国会|The bill was passed by ___ last month.|cn
+1096|(connects;with/connected;with)|连接|This road ___ the village ___ the main highway.|cn
+1097|conscious|意识到的|He was ___ of the risks but decided to proceed anyway.|cn
+1098|consequences|后果|You must accept the ___ of your actions.|cn
+1099|conservative|保守的|He holds fairly ___ views on education.|cn
+1100|considering|考虑|We are still ___ whether to accept the offer.|cn
+1101|consists|由……组成|The team ___ of six players and a coach.|cn
+1102|constitute|构成|Women ___ over half of the workforce in this industry.|cn
+1103|construct|建造|They plan to ___ a new bridge across the river.|cn
+1104|consult|咨询|You should ___ a doctor before taking this medicine.|cn
+1105|consumes|消耗|This machine ___ a lot of electricity.|cn
+1106|contact|联系|Please ___ me if you need any further information.|cn
+1107|contains|包含|The box ___ several old photographs and letters.|cn
+1108|contemporary|当代的|The museum has a fine collection of ___ art.|cn
+1109|context|语境|You can often guess a word's meaning from the ___ .|cn
+1110|continent|大陆|Africa is the second largest ___ in the world.|cn
+1111|contract|合同|She signed a two-year ___ with the company.|cn
+1112|contrast|对比|There is a sharp ___ between the two brothers' personalities.|cn
+1113|(contributes/contributed)|贡献|Everyone ___ something to the success of the project.|cn
+1114|control|控制|He lost ___ of the car on the icy road.|cn
+1115|convenient|方便的|Would it be ___ for you to meet on Friday?|cn
+1116|conventional|传统的|She prefers a more ___ style of dress.|cn
+1117|(converted)(transformed)|转换，改造|The old factory has been ___ into a museum.|cn
+1118|convey|传达|Words cannot ___ how grateful I am for your help.|cn
+1119|convinced|说服|I finally ___ him to see a doctor.|cn
+1120|cope|应对|She found it hard to ___ with the pressure of the job.|cn
+1121|corresponding|通信；相符|We have been ___ with each other for years.|cn
+1122|corrupt|腐败的|The ___ official was removed from his position.|cn
